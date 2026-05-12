@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url("https://picsum.photos/1920/1080");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh
+}
+
+.container {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    color: #fff;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    /* background-color: #007BFF;
+    color: #fff; */
+    transition: opacity 0.3s ease;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#rock {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+#paper {
+    background-color: #06345c;
+    color: #fff;
+}
+
+#scissors {
+    background-color: #b4120d;
+    color: #fff;
+}
